@@ -43,7 +43,7 @@ function DemoMeetingTab({ label }: { label: string }) {
   };
   return (
     <div className={styles.tabContent}>
-      <p style={{ marginTop: 0 }}>Try LiveKit Meet for free with our live demo project.</p>
+      <p style={{ marginTop: 0 }}>Start an unlimited and secure meeting now.</p>
       <button className="lk-button" onClick={startMeeting}>
         Start Meeting
       </button>
@@ -63,7 +63,7 @@ function CustomConnectionTab({ label }: { label: string }) {
   return (
     <form className={styles.tabContent} onSubmit={onSubmit}>
       <p style={{ marginTop: 0 }}>
-        Connect LiveKit Meet with a custom server using LiveKit Cloud or LiveKit Server.
+        Connect LiveKit Meet with a custom server.
       </p>
       <input
         id="serverUrl"
@@ -113,33 +113,30 @@ const Home = ({ tabIndex }: InferGetServerSidePropsType<typeof getServerSideProp
     <>
       <main className={styles.main} data-lk-theme="default">
         <div className="header">
-          <img src="/images/livekit-meet-home.svg" alt="LiveKit Meet" width="360" height="45" />
+          <img src="/images/londonos-logo-svg.svg" alt="Londonos Meet" width="360" height="45" />
           <h2>
-            Open source video conferencing app built on{' '}
-            <a href="https://github.com/livekit/components-js?ref=meet" rel="noopener">
-              LiveKit&nbsp;Components
+           Unlimited secure video conferencing app built on{' '}
+            <a href="https://londonos.uk/?ref=meet" rel="noopener">
+              Londonos Meet
             </a>
             ,{' '}
-            <a href="https://livekit.io/cloud?ref=meet" rel="noopener">
-              LiveKit&nbsp;Cloud
+            <a href="https://https://londonos.uk/blog/?ref=meet" rel="noopener">
+              More About Londonos Meet 
             </a>{' '}
-            and Next.js.
+            
           </h2>
         </div>
         <Tabs selectedIndex={tabIndex} onTabSelected={onTabSelected}>
-          <DemoMeetingTab label="Demo" />
+          <DemoMeetingTab label="Login" />
           <CustomConnectionTab label="Custom" />
         </Tabs>
       </main>
       <footer data-lk-theme="default">
         Hosted on{' '}
-        <a href="https://livekit.io/cloud?ref=meet" rel="noopener">
-          LiveKit Cloud
+        <a href="https://londonos.uk/?ref=meet" rel="noopener">
+          Londonos Cloud Technologies
         </a>
-        . Source code on{' '}
-        <a href="https://github.com/livekit/meet?ref=meet" rel="noopener">
-          GitHub
-        </a>
+        
         .
       </footer>
     </>
